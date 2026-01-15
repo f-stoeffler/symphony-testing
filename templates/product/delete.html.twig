@@ -1,0 +1,15 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}Hello ProductController!
+{% endblock %}
+
+{% block body %}
+    <div class="container">
+        <h1>Delete Product "{{ id }}"</h1>
+        <p>Are you sure about that?</p>
+        <form method="post">
+            <button class="btn btn-danger">Yea</button>
+            <a class="btn btn-primary" href="{{ path('product_show', {'id': id}) }}">NOOOOO SOTP</a>
+        </form>
+    </div>
+{% endblock %}

@@ -1,0 +1,31 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}Hello ProductController!
+{% endblock %}
+
+{% block body %}
+
+	<div class="container">
+		<h1>Hello
+			{{ controller_name }}! ✅</h1>
+
+		This friendly message is coming from:
+		<ul>
+			<li>Your controller at
+				<code>F:/docs/Documents/repositories/shopping_list/src/Controller/ProductController.php</code>
+			</li>
+			<li>Your template at
+				<code>F:/docs/Documents/repositories/shopping_list/templates/product/index.html.twig</code>
+			</li>
+		</ul>
+		<p>Here we have some interesting products:</p>
+        {% for product in products %}
+		<div class="mb-4">
+			<div class="h2"><a href="{{ path('product_show', {'id': product.id}) }}">{{ product.name }}</a></div>
+			<div class="">{{ product.description }}</div>
+			<div class="fs-6 text-body-secondary">{{ product.size }}</div>
+		</div>
+        {% endfor %}
+
+	</div>
+{% endblock %}

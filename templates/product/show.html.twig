@@ -1,0 +1,20 @@
+{% extends 'base.html.twig' %} {% block title %}Hello ProductController! {%
+endblock %} {% block body %}
+<div class="container">
+    <div class="mb-4">
+        <h2 class="">{{ product.name }}</h2>
+        <div class="">{{ product.description }}</div>
+        <div class="fs-6 text-body-secondary">{{ product.size }}</div>
+    </div>
+    <a
+        class="btn btn-primary"
+        href="{{ path('product_edit', {'id': product.id}) }}"
+        >Edit</a
+    >
+    <a
+        class="btn btn-danger"
+        href="{{ path('product_delete', {'id': product.id}) }}"
+        >Delete</a
+    >
+</div>
+{% endblock %}
